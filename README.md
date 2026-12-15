@@ -33,4 +33,4 @@ pytest -q
 
 The CSV is synthetic and labeled. Replace `data/blood_donations.csv` with the real Give Life data and retrain.
 
-Part of [AI Portfolio Lab](https://github.com/Irfandroid/ai-portfolio-lab). MIT licensed.
+MIT licensed.

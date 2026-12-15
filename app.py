@@ -23,7 +23,7 @@ import ui  # noqa: E402
 
 app = FastAPI(title="Blood donation AutoML")
 app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
-REPO = "https://github.com/Irfandroid/ai-lab-blood-donation"
+REPO = "https://github.com/Irfandroid/blood-donation-automl"
 
 
 @lru_cache(maxsize=1)
